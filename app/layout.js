@@ -9,9 +9,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata = {
-  title: "jishu@portfolio:— Jishu Sardar",
+  title: "jishu@portfolio: Jishu Sardar",
   description:
-    "Hollywood tmux-style tiling terminal resume dashboard of Jishu Sardar — Backend & AI Engineer.",
+    "Resume dashboard of Jishu Sardar — Backend & AI Engineer.",
 };
 
 export const viewport = {
@@ -21,7 +21,7 @@ export const viewport = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={jetbrainsMono.variable} data-theme="hollywood">
-      <body className="min-h-screen bg-[var(--term-bg)] font-mono text-[var(--term-fg)] antialiased lg:overflow-hidden">
+      <body className="min-h-screen bg-[var(--term-bg)] font-mono text-[var(--term-fg)] antialiased lg:overflow-hidden" suppressHydrationWarning>
         {children}
       </body>
     </html>

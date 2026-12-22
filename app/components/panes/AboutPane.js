@@ -6,9 +6,6 @@ import TechStackBadges from "../TechStackBadges";
 export default function AboutPane() {
   return (
     <div className="space-y-2.5">
-      <pre className="overflow-x-auto text-[7px] leading-[1.1] text-[var(--pane-about)] sm:text-[8px]">
-        {ASCII_BANNER.join("\n")}
-      </pre>
 
       <div className="border-l-2 border-[var(--pane-about)] pl-2.5">
         <p className="text-sm font-bold text-[var(--term-fg)]">{profile.name}</p>
@@ -26,9 +23,7 @@ export default function AboutPane() {
         <dd className="text-[var(--term-fg)]/85">{profile.location}</dd>
       </dl>
 
-      <p className="border-t border-white/[0.06] pt-2 text-[11px] text-[var(--term-muted)]">
-       <TechStackBadges />
-      </p>
+      <TechStackBadges />
     </div>
   );
 }
