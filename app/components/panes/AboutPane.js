@@ -8,7 +8,7 @@ export default function AboutPane() {
     <div className="space-y-2.5">
 
       <div className="border-l-2 border-[var(--pane-about)] pl-2.5">
-        <p className="text-sm font-bold text-[var(--term-fg)]">{profile.name}</p>
+        <h1 className="text-sm font-bold text-[var(--term-fg)]">{profile.name}</h1>
         <p className="text-[11px] text-[var(--pane-about)]">{profile.role}</p>
       </div>
 

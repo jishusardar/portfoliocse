@@ -8,7 +8,7 @@ export const profile = {
   university: "Maulana Abul Kalam Azad University of Technology, W.B.",
   email: "jishusardar01@gmail.com",
   phone: "+91-7908936337",
-  location: "Berhampore, West Bengal, India",
+  location: "Kolkata",
   resumePath: "/JISHU_SARDAR_CV.pdf",
   resumeFileName: "JISHU_SARDAR_CV.pdf",
   links: {

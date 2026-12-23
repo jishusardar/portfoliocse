@@ -8,10 +8,31 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const siteUrl = "https://jishu-sardar.vercel.app";
+const title = "jishu@portfolio: Jishu Sardar";
+const description =
+  "Resume dashboard of Jishu Sardar — Backend & AI Engineer.";
+
 export const metadata = {
-  title: "jishu@portfolio: Jishu Sardar",
-  description:
-    "Resume dashboard of Jishu Sardar — Backend & AI Engineer.",
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    url: siteUrl,
+    siteName: "Jishu Sardar Portfolio",
+    title,
+    description,
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary",
+    title,
+    description,
+  },
 };
 
 export const viewport = {
