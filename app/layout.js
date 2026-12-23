@@ -1,5 +1,6 @@
 import { JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
@@ -44,6 +45,7 @@ export default function RootLayout({ children }) {
     <html lang="en" className={jetbrainsMono.variable} data-theme="hollywood">
       <body className="min-h-screen bg-[var(--term-bg)] font-mono text-[var(--term-fg)] antialiased lg:overflow-hidden" suppressHydrationWarning>
         {children}
+<SpeedInsights/>
       </body>
     </html>
   );
